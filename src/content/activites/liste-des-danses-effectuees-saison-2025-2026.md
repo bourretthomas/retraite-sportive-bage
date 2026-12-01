@@ -43,7 +43,7 @@ choregraphies:
       - titre: WHO NEEDS TO KNOW
         video: https://youtu.be/nm5Y_jAxpIM?si=s2cGO6cFhykN4dbI
       - titre: COMMENT CA VA ?
-        video: https://youtu.be/ReifZIzvp1s?si=pKzbl3G7XhzuktUl
+        video: https://www.youtube.com/watch?v=FijicQbVAGk
       - titre: LOCA LOCA
         video: https://www.youtube.com/watch?v=IWaUskcHTSU
       - titre: LA CULPA
