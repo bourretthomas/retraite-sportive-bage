@@ -28,7 +28,7 @@ choregraphies:
         video: https://youtube.com/watch?v=gYb5PX1rZn0&is=FJr_YcxIW5OO3i5K
       - titre: COCO NANA (JDD)
         video: https://www.youtube.com/watch?v=hW1rWZTyl28
-  - cours: MARDI 1er décembre - 10 h 20 - 11 h 50 - cours débutantes
+  - cours: MARDI 8 décembre - 10 h 20 - 11 h 50 - cours débutantes
     danses:
       - titre: JIVE ALL NIGHT
         video: https://youtube.com/watch?v=gYb5PX1rZn0&is=FJr_YcxIW5OO3i5K
