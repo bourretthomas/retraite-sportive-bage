@@ -26,16 +26,18 @@ choregraphies:
         video: https://www.youtube.com/watch?v=kjHhUuKSDRY
       - titre: JIVE ALL NIGHT
         video: https://youtube.com/watch?v=gYb5PX1rZn0&is=FJr_YcxIW5OO3i5K
+      - titre: COCO NANA (JDD)
+        video: https://www.youtube.com/watch?v=hW1rWZTyl28
   - cours: MARDI 1er décembre - 10 h 20 - 11 h 50 - cours débutantes
     danses:
-      - titre: AZIZAM
-        video: https://www.youtube.com/watch?v=8dlgWQrv1E4
-      - titre: DANCE BY MY SIDE
-        video: https://www.youtube.com/watch?v=A4r4--btbxs
       - titre: JIVE ALL NIGHT
         video: https://youtube.com/watch?v=gYb5PX1rZn0&is=FJr_YcxIW5OO3i5K
       - titre: RHUMBUMBUMBA (JDD)
         video: https://www.youtube.com/watch?v=kjHhUuKSDRY
+      - titre: MAMBO UP
+        video: https://www.youtube.com/watch?v=sr3sOtZZoxg
+      - titre: STAND BY ME
+        video: https://www.youtube.com/watch?v=IokaDpYQAVE
   - cours: JEUDI 3 décembre  14 h - 16 h
     danses:
       - titre: WHO NEEDS TO KNOW
