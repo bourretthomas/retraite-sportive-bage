@@ -38,18 +38,19 @@ choregraphies:
         video: https://www.youtube.com/watch?v=sr3sOtZZoxg
       - titre: STAND BY ME
         video: https://www.youtube.com/watch?v=IokaDpYQAVE
-  - cours: JEUDI 3 décembre  14 h - 16 h
+  - cours: JEUDI 10 décembre  14 h - 16 h
     danses:
-      - titre: WHO NEEDS TO KNOW
-        video: https://youtu.be/nm5Y_jAxpIM?si=s2cGO6cFhykN4dbI
-      - titre: COMMENT CA VA ?
-        video: https://www.youtube.com/watch?v=FijicQbVAGk
-      - titre: LOCA LOCA
-        video: https://www.youtube.com/watch?v=IWaUskcHTSU
-      - titre: LA CULPA
-        video: https://www.youtube.com/watch?v=PmjDYUwuRaI
       - video: https://www.youtube.com/watch?v=A6fgutHUKZg
         titre: MAMMA DOLLY JESUS
+      - titre: JIVE ALL NIGHT
+      - titre: TEXAS STOM
+        video: https://youtu.be/z7iYyich-10?si=84YV8mMiBNA0mZh6
+      - titre: IRISH STEW
+        video: https://youtu.be/Chl9NdXgqBw?si=wBR_dFeg950AxvdV
+      - titre: REGGAE 2020
+        video: https://youtu.be/Chl9NdXgqBw?si=wBR_dFeg950AxvdV
+      - titre: QUE SI QUE NO
+        video: https://youtu.be/FiqJ8274l78?si=hXwCM_Vxl5YwudDj
   - cours: "RECAPITULATIF DANSES DU MARDI "
     danses: []
   - cours: DANSES DE LA JOURNEE DE LA DANSE
