@@ -65,7 +65,7 @@ choregraphies:
       - titre: HEY CABALLERO (proposée par Bourg)
         video: https://www.youtube.com/watch?v=UuA5Pd6iagw
       - titre: COCO NANA (proposée par Bourg)
-        video: https://www.youtube.com/watch?v=hW1rWZTyl28
+        video: https://www.youtube.com/watch?v=krGUELmxNW4
       - titre: BACHATA (proposée par Dortan)
         video: https://www.youtube.com/watch?v=galUf6irppo
       - titre: Comment ça va ? (proposée par Dortan)
