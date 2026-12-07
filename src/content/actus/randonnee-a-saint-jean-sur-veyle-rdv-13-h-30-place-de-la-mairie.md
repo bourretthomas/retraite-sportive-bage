@@ -1,5 +1,5 @@
 ---
-titre: RANDONNEE A SAINT JEAN SUR VEYLE - RDV 13 h 30 - PLACE DE LA MAIRIE
+titre: Randonnée à St Jean sur Veyle - 13 h 30 - PLACE DE LA MAIRIE
 date: 2027-01-08
 photos:
   - position: 50% 50%
