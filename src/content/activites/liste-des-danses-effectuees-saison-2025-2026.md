@@ -63,7 +63,7 @@ choregraphies:
       - titre: DIGIDI DIGIDI (danse proposée par notre club pour la JDD)
         video: https://www.youtube.com/watch?v=B_j5yTJbGmo
       - titre: HEY CABALLERO (proposée par Bourg)
-        video: https://www.youtube.com/watch?v=Rx_88OQX4Gc
+        video: https://www.youtube.com/watch?v=UuA5Pd6iagw
       - titre: COCO NANA (proposée par Bourg)
         video: https://www.youtube.com/watch?v=hW1rWZTyl28
       - titre: BACHATA (proposée par Dortan)
