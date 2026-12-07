@@ -48,7 +48,7 @@ choregraphies:
       - titre: IRISH STEW
         video: https://youtu.be/Chl9NdXgqBw?si=wBR_dFeg950AxvdV
       - titre: REGGAE 2020
-        video: https://youtu.be/Chl9NdXgqBw?si=wBR_dFeg950AxvdV
+        video: https://www.youtube.com/watch?v=f2fU0YnN-DM
       - titre: QUE SI QUE NO
         video: https://youtu.be/FiqJ8274l78?si=hXwCM_Vxl5YwudDj
   - cours: "RECAPITULATIF DANSES DU MARDI "
