@@ -16,7 +16,7 @@ animateurs:
   - nom: Brigitte FRONTIERE
     tel: 06.19.33.10.71
 choregraphies:
-  - cours: "MARDI  8 décembre - 8 h 45 - 10 h 15 : danseuses confirmées "
+  - cours: "MARDI  15 décembre - 8 h 45 - 10 h 15 : danseuses confirmées "
     danses:
       - titre: MOVIMIENTO
         video: https://www.youtube.com/watch?v=Q5n0ZcZ4YXA
@@ -28,7 +28,7 @@ choregraphies:
         video: https://youtube.com/watch?v=gYb5PX1rZn0&is=FJr_YcxIW5OO3i5K
       - titre: COCO NANA (JDD)
         video: https://www.youtube.com/watch?v=krGUELmxNW4
-  - cours: MARDI 8 décembre - 10 h 20 - 11 h 50 - cours débutantes
+  - cours: MARDI 15 décembre - 10 h 20 - 11 h 50 - cours débutantes
     danses:
       - titre: JIVE ALL NIGHT
         video: https://youtube.com/watch?v=gYb5PX1rZn0&is=FJr_YcxIW5OO3i5K
