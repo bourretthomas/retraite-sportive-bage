@@ -1,9 +1,11 @@
 ---
 titre: SORTIE BOWLING
-date: 2026-12-11
+date: 2027-01-15
 photos:
   - position: 50% 50%
     couverture: false
     image: /images/oip.jpg
+    legende: Prévue le jeudi 14 janvier, la sortie bowling est reportée au vendredi
+      15 janvier
 ---
 C
