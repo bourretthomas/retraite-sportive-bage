@@ -1,5 +1,5 @@
 ---
-titre: SORTIE BOWLING
+titre: SORTIE BOWLING - Prévue le jeudi 14 et reportée au vendredi 15 janvier
 date: 2027-01-15
 photos:
   - position: 50% 50%
