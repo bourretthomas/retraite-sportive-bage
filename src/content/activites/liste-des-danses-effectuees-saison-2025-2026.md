@@ -38,7 +38,7 @@ choregraphies:
         video: https://www.youtube.com/watch?v=sr3sOtZZoxg
       - titre: STAND BY ME
         video: https://www.youtube.com/watch?v=IokaDpYQAVE
-  - cours: JEUDI 10 décembre  14 h - 16 h
+  - cours: JEUDI 17 décembre  14 h - 16 h
     danses:
       - video: https://www.youtube.com/watch?v=A6fgutHUKZg
         titre: MAMMA DOLLY JESUS
@@ -51,8 +51,6 @@ choregraphies:
         video: https://www.youtube.com/watch?v=f2fU0YnN-DM
       - titre: QUE SI QUE NO
         video: https://youtu.be/FiqJ8274l78?si=hXwCM_Vxl5YwudDj
-  - cours: "RECAPITULATIF DANSES DU MARDI "
-    danses: []
   - cours: DANSES DE LA JOURNEE DE LA DANSE
     danses:
       - titre: I LOVE THAT DANCE (proposée par Attignat)
@@ -80,9 +78,7 @@ choregraphies:
       - titre: LOVE ME TWO HAVEN (Viriat)
         video: https://www.youtube.com/watch?v=armcIOqyypc
 photos:
-  - image: /images/groupe-bage.jpg
-  - image: /images/igjp1929.jpg
-  - image: /images/ensemble.jpg
-    legende: ""
+  - image: /images/img_2367.jpeg
+  - image: /images/img_2369.jpeg
 ---
 #### **JOURNEE DE LA DANSE LE MARDI 6 AVRIL 2027 A BOURG EN BRESSE**
