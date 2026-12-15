@@ -79,6 +79,7 @@ choregraphies:
         video: https://www.youtube.com/watch?v=armcIOqyypc
 photos:
   - image: /images/img_2367.jpeg
+    legende: Nous étions 46 ce mardi 15 décembre pour un moment convivial
   - image: /images/img_2369.jpeg
 ---
 #### **JOURNEE DE LA DANSE LE MARDI 6 AVRIL 2027 A BOURG EN BRESSE**
