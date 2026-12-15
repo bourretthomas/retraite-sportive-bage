@@ -79,7 +79,10 @@ choregraphies:
         video: https://www.youtube.com/watch?v=armcIOqyypc
 photos:
   - image: /images/img_2367.jpeg
-    legende: Nous étions 46 ce mardi 15 décembre pour un moment convivial
+    legende: Nous étions 46 ce mardi 15 décembre réunies pour fêter le dernier cours
+      de 2026
   - image: /images/img_2369.jpeg
+    legende: Un moment convivial marquant la bonne entente qui règne au sein de ces
+      cours de danse
 ---
 #### **JOURNEE DE LA DANSE LE MARDI 6 AVRIL 2027 A BOURG EN BRESSE**
