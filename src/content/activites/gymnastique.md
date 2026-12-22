@@ -14,13 +14,11 @@ animateurs:
   - nom: Michèle Blanc
   - nom: Nicole Goyon
 photos:
-  - image: /images/20251218_090749.jpg
-  - image: /images/20251218_100900.jpg
-  - image: /images/20260108_110949.jpg
-  - image: /images/20260618_090930.jpg
-  - image: /images/20260618_095449.jpg
-  - image: /images/20260618_123915.jpg
-  - image: /images/20260618_124031.jpg
+  - image: /images/pano_20261217_090805.jpg
+  - image: /images/noel-.jpg
+  - image: /images/img_20261203_105603.jpg
+  - image: /images/img_20261203_105539.jpg
+  - image: /images/img_20261203_105528.jpg
 ---
 
 Gymnastique d'entretien pour travailler l'équilibre, la souplesse et le tonus, en douceur et en musique.
